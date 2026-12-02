@@ -9,8 +9,8 @@ function App() {
 
   return (
     <>
-      <section>
-        <h1>Hailie's Portfolio</h1>
+      <section class="bg-[#E2E8F0] rounded-b-full w-5/6" >
+        <h1 class="text-black">Hailie's Portfolio</h1>
       </section>
       <section>
         <h1>Projects</h1>
@@ -22,24 +22,24 @@ function App() {
           <li>Feature 2</li>
           <li>Feature 3</li>  
         </ul>
-        <button src="https://github.com/hjuliano24/hjuliano-lab3.git" target="_blank" rel="noopener noreferrer">
+        <a src="https://github.com/hjuliano24/hjuliano-lab3.git" target="_blank" rel="noopener noreferrer">
           Repo
-        </button>
-        <button src="https://hjuliano-lab3-no9x57osa-hjuliano24s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">
+        </a>
+        <a src="https://hjuliano-lab3-no9x57osa-hjuliano24s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">
           Live
-        </button>
+        </a>
         <img src={heroImg} alt="Project 1 Screenshot" />
       </section>
       <section>
-        <button src="https://www.linkedin.com/in/hailie-juliano/" target="_blank" rel="noopener noreferrer">
+        <a src="https://www.linkedin.com/in/hailie-juliano/" target="_blank" rel="noopener noreferrer">
           LinkedIn
-        </button>
-        <button src="https://github.com/hjuliano24" target="_blank" rel="noopener noreferrer">
+        </a>
+        <a src="https://github.com/hjuliano24" target="_blank" rel="noopener noreferrer">
           GitHub
-        </button>
-        <button src="mailto:hailie.juliano@gmail.com">
+        </a>
+        <a src="mailto:hailie.juliano@gmail.com">
           Email
-        </button>
+        </a>
       </section>
     </>
   )

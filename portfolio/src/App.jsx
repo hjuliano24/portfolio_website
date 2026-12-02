@@ -9,11 +9,11 @@ function App() {
 
   return (
     <>
-      <section class="bg-[#E2E8F0] rounded-b-full w-5/6" >
+      <section class="max-w-4xl mx-auto px-4 bg-[#E2E8F0] rounded-b-full w-1/2 aspect-2/1" >
         <h1 class="text-black">Hailie's Portfolio</h1>
       </section>
-      <section>
-        <h1>Projects</h1>
+      <section class="max-w-4xl mx-auto px-4">
+        <h1 class="border-2 w-96">Projects</h1>
         <h2>Project 1</h2>
         <p>Description of Project 1</p>
         <h4>Skills</h4>
